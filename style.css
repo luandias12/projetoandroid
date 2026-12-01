@@ -8,11 +8,24 @@
 }
 
 
+
 body {
     background-color: rgb(217, 217, 249);
     font-family: Arial, Helvetica, sans-serif;
 }
+
+main p {
+    margin: 15px 0px;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 1em;
+    font-size: 1em;
+
+}
 header {
+    min-height: 160px;
+    text-align: center;
+    padding-top: 40px;
     background-color: rgb(61, 93, 61);
 }
 
@@ -20,17 +33,51 @@ header {
 header > h1 {
     color:white;
     font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+    font-size: 3em;
 
 }
 
 header > p {
     color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2em;
+    max-width: 600px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin: auto;
+    text-shadow: 0px 7px 7px black;
+    
 }
 nav {
-    background-color: white;
+    background-color: rgb(26, 36, 29);
+    padding: 10px;
+    box-shadow: 0px 7px 7px black;
+}
+
+nav > a {
+    
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav > a:hover {
+    background-color: green;
+    color: rgb(37, 37, 37);
 }
 main {
+
+    min-width: 300px;
+    max-width: 1000px;
+    margin: auto;
+    margin-bottom: 20px;
+    padding: 20px;
     background-color: white;
+    box-shadow: 0px 0px 5px rgb(44, 43, 43);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
 }
 
 main h1 {
@@ -41,6 +88,28 @@ main h1 {
 main h2 {
     font-family:cursive;
     
+}
+
+main img {
+    width: 100%;
+}
+
+aside {
+    background-color:rgb(181, 255, 181);
+    padding: 10px;
+    border-radius: 10xp;
+    
+}
+aside > h3 {
+    background-color: green;
+    padding: 10px;
+    margin: -10 -10 0px -10px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+aside > ul {
+    list-style-position: inside;
+    columns: 2;
 }
 
 footer {
