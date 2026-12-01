@@ -1,0 +1,49 @@
+@charset "UTF-8";
+
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+body {
+    background-color: rgb(217, 217, 249);
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: rgb(61, 93, 61);
+}
+
+
+header > h1 {
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+header > p {
+    color: white;
+}
+nav {
+    background-color: white;
+}
+main {
+    background-color: white;
+}
+
+main h1 {
+    font-family:cursive;
+
+}
+
+main h2 {
+    font-family:cursive;
+    
+}
+
+footer {
+    background-color: black;
+    color: white;
+}
